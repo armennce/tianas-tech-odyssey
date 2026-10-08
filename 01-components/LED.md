@@ -23,6 +23,8 @@ So when, the current passes through (from N --> P/ yes cause the current goes fr
 
 * why is there a colour difference ?
   Basically, we use a different material for a different amount of energy liberated.
+  material --> length wave --> specific range of energy.
+  so the colour that we see is basically the sign of a different level of energy. 
 
   Blue LED --> Nitrure of Gallium
   Green or red LED -- Phosphorus of Gallium
@@ -31,8 +33,8 @@ So when, the current passes through (from N --> P/ yes cause the current goes fr
   --> both are true and linked !
   the chemical material determines the energy emitted by the photon and this energy corresponds to a wavelength. Basically, it's the wavelength that our brain associates/ translates to a colour.
 
-  * another question : I was wondering about the translation and the rigourosity of the terms I used. Does the brain translates or construct the colour in accord with the wavelength it captures ?
-  * then I have this magnificent question : mais du coup moi ce que je n'arrive pas à saisir, c'est comment notre cerveau construit ce qu'est la couleur ? Je comprends parfaitement le truc de les cônes transmettent un signal électrique au cerveau selon la longueur d'onde qu'ils captent etc; Mais moi c'est le après. J'imagine que c'est chimique mais ça marche comment pour reconstruire telle couleur ? Façon de parler mais est-ce que c'est (en comparaison) : on a une odeur de chocolat et on entend un truc moelleux du coup on devine que c'est un moelleux ou un fondant au chocolat ? Ou genre c'est comment 😭
+  * another question : I was wondering about the translation and the rigourosity of the terms I used. Does the brain translates or construct the colour with respect with the wavelength it captures ?
+  * then I have this magnificent question : mais du coup moi ce que je n'arrive pas à saisir, c'est comment notre cerveau construit ce qu'est la couleur ? Je comprends parfaitement le truc de les cônes transmettent un signal électrique au cerveau selon la longueur d'onde qu'ils captent etc; Mais moi c'est le après. J'imagine que c'est chimique mais ça marche comment pour reconstruire telle couleur ? Façon de parler mais est-ce que c'est (en comparaison) : on a une odeur de chocolat et on sent un truc moelleux du coup on devine que c'est un moelleux ou un fondant au chocolat ? Ou genre c'est comment 😭
  
   * Haha j'adore la métaphore du moelleux au chocolat 😄 Et elle est pas si loin de la réalité !
 Ce qu'on sait
