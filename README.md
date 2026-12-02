@@ -29,7 +29,5 @@ I have structured this notebook into four distinct parts, mapping my journey fro
   * *Featuring:* My touch-sensitive smart lamp and my upcoming explorations into e-textiles and wearable tech.
 
 ## 📬 Connect with Me
-
-* **GitHub:** [Your GitHub Link Here]
-* **LinkedIn:** [Your LinkedIn Link Here]
+* **LinkedIn:** [www.linkedin.com/in/armence-soatiana-ratsimbazafy]
 
